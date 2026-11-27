@@ -1,0 +1,23 @@
+---
+strategy: polling
+no_screen_padding: 'yes'
+dark_mode: 'no'
+static_data: ''
+polling_verb: get
+# The Serverless transform (transform.js) does all the real fetching, since it
+# has to discover leagues first. This URL is only here because Serverless is
+# documented for the polling strategy; its response is ignored.
+polling_url: https://tagrugby.spawtz.com/External/Fixtures/Feed.aspx?Type=Leagues&VenueId=3
+polling_headers: ''
+polling_body: ''
+id: 257833
+name: Tag Rugby Fixtures
+refresh_interval: 180
+custom_fields:
+- keyname: teams
+  field_type: text
+  name: Teams
+  description: 'A venue ID followed by the team names at that venue, e.g. "5, The Wookiees Strike Back, 3, Distillers, Distillery Dynamite". Commas or new lines both work. The current league is found automatically.'
+  help_text: 'The venue ID is the VenueId=... number in a tagrugby.spawtz.com fixtures link (Drumcondra is 3).'
+  placeholder: "3, Distillers, Distillery Dynamite"
+  rows: 4

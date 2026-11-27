@@ -1,0 +1,7 @@
+---
+watch:
+- src
+time_zone: Europe/Dublin
+custom_fields:
+  teams: 5, The Wookiees Strike Back, 3, Distillers, Distillery Dynamite,6,Springboks
+    (Thurs)

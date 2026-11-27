@@ -1,0 +1,19 @@
+<div class="layout layout--col">
+  {% assign t = teams.first %}
+  {% if t and t.next %}
+    <span class="label label--small">{{ t.team }}</span>
+    <span class="value value--small">{% if t.next.live %}LIVE{% else %}{{ t.next.day }} {{ t.next.time }}{% endif %}</span>
+    <span class="title title--small">{% if t.next.home %}vs{% else %}@{% endif %} {{ t.next.opponent }}</span>
+    <span class="description">{{ t.next.relative }}</span>
+    {% if teams.size > 1 %}<span class="description">+{{ teams.size | minus: 1 }} more team{% if teams.size > 2 %}s{% endif %}</span>{% endif %}
+  {% elsif t %}
+    <span class="label label--small">{{ t.team }}</span>
+    <span class="title title--small">{% if t.status == "tbc" %}Next fixture TBC{% elsif t.status == "finished" %}League finished{% else %}{{ t.message }}{% endif %}</span>
+  {% else %}
+    <span class="title title--small">Add teams in plugin settings</span>
+  {% endif %}
+</div>
+
+<div class="title_bar">
+  <span class="title">{{ trmnl.plugin_settings.instance_name }}</span>
+</div>

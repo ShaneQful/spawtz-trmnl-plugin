@@ -1,0 +1,38 @@
+<div class="layout layout--col layout--top">
+  {% if teams.size == 0 %}
+    <span class="title">Add your teams in the plugin settings</span>
+    <span class="description">One per line: venueId, Team Name (e.g. 3, Distillers)</span>
+  {% endif %}
+  <div class="columns">
+    <div class="column">
+      {% for t in teams %}
+      <div class="item">
+        <div class="meta"></div>
+        <div class="content">
+          <span class="label">{{ t.team }}{% if t.position %} · {{ t.position }}/{{ t.team_count }} · {{ t.points }} pts{% endif %}</span>
+          {% if t.next %}
+            <span class="value">{% if t.next.live %}LIVE · {% endif %}{{ t.next.day }} {{ t.next.date }} · {{ t.next.time }}</span>
+            <span class="title">{% if t.next.home %}vs{% else %}@{% endif %} {{ t.next.opponent }}</span>
+            <span class="description">{{ t.next.relative }} · {{ t.next.pitch }}</span>
+          {% elsif t.status == "tbc" %}
+            <span class="title">Next fixture TBC</span>
+            {% elsif t.status == "finished" %}
+            <span class="title">League finished</span>
+          {% else %}
+            <span class="title">{{ t.message }}</span>
+          {% endif %}
+          {% if t.last %}
+            <span class="description">Last: {{ t.last.result }} {{ t.last.score_for }}–{{ t.last.score_against }} v {{ t.last.opponent }} ({{ t.last.date }})</span>
+          {% endif %}
+          {% if t.league %}<span class="description">{{ t.league }}{% if t.division != "" %} · {{ t.division }}{% endif %}</span>{% endif %}
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+<div class="title_bar">
+  <span class="title">{{ trmnl.plugin_settings.instance_name }}</span>
+  <span class="instance">Updated {{ updated_at }}</span>
+</div>
