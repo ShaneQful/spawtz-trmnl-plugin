@@ -1,7 +1,7 @@
 # spawtz-trmnl-plugin
 Tag Rugby Spawtz Plugin for trmnl.com
 
-<img width="844" height="501" alt="image" src="https://github.com/user-attachments/assets/6f922282-85f9-4ca0-bda7-e1300b0b478c" />
+<img width="844" height="501" alt="image" src="https://private-user-images.githubusercontent.com/1859598/722394579-3f4328f5-cb34-47f8-ae28-7ecd29204515.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTU5MDc1NDEsIm5iZiI6MTc5NTkwNzI0MSwicGF0aCI6Ii8xODU5NTk4LzcyMjM5NDU3OS0zZjQzMjhmNS1jYjM0LTQ3ZjgtYWUyOC03ZWNkMjkyMDQ1MTUucG5nP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI2MTEyOCUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNjExMjhUMjMwNzIxWiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9NzJjNzczMzNhM2RlZjBiZjY3NDFmNmUxNzY1YTA4Y2UwOWJiNmQ2Yzk1MmE5ZTVmOWQ2NTlkNDg1NjUzMjllYyZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QmcmVzcG9uc2UtY29udGVudC10eXBlPWltYWdlJTJGcG5nIn0.6oIKAcUX3Eshz3osrFVSuRH7szNrBVhmbARVRZur-dc" />
 
 Shows the next match, last result and league position for any number of teams
 on [tagrugby.spawtz.com](https://tagrugby.spawtz.com). You give a venue and a
