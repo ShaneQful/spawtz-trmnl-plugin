@@ -1,0 +1,27 @@
+<div class="layout">
+  <div class="columns">
+    {% for t in teams limit: 3 %}
+    <div class="column">
+      <span class="label">{{ t.team }}{% if t.position %} · {{ t.position }}/{{ t.team_count }}{% endif %}</span>
+      {% if t.next %}
+        <span class="value value--small">{% if t.next.live %}LIVE{% else %}{{ t.next.day }} {{ t.next.time }}{% endif %}</span>
+        <span class="title title--small">{% if t.next.home %}vs{% else %}@{% endif %} {{ t.next.opponent }}</span>
+        <span class="description">{{ t.next.relative }}</span>
+      {% elsif t.status == "tbc" %}
+        <span class="title title--small">Next fixture TBC</span>
+        {% elsif t.status == "finished" %}
+        <span class="title title--small">League finished</span>
+      {% else %}
+        <span class="title title--small">{{ t.message }}</span>
+      {% endif %}
+      {% if t.last %}<span class="description">Last: {{ t.last.result }} {{ t.last.score_for }}–{{ t.last.score_against }}</span>{% endif %}
+    </div>
+    {% endfor %}
+    {% if teams.size == 0 %}<span class="title title--small">Add teams in plugin settings</span>{% endif %}
+  </div>
+</div>
+
+<div class="title_bar">
+  <span class="title">{{ trmnl.plugin_settings.instance_name }}</span>
+  <span class="instance">{{ updated_at }}</span>
+</div>

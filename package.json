@@ -1,0 +1,11 @@
+{
+  "name": "spawtz-trmnl-plugin",
+  "private": true,
+  "description": "TRMNL plugin showing upcoming Spawtz tag rugby fixtures for N teams",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test \"test/**/*.test.js\"",
+    "live": "node scripts/live.js",
+    "preview": "trmnlp serve"
+  }
+}
